@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <h1 style = "font-size 20px,"
+              "font-color blue;">ABES ENGINEERING COLLEGE</h1>
+</head>
+<body bgcolor = "lightblue">
+    <h2 align="center"> User Personal Information</h2>
+    <form align="center">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required> <!--input type email and not text as it checks for @ and .-->
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required> <!-- input type password as it gets a hide and type feature-->
+        <br><br>
+        <label for ="dob"> date of birth:</label>
+        <input type="date" id = "dob" name="dob"> <!-- input type date opens a calender-->
+        <br><br>
+        <label for="attempt">Attempt:</label>
+        <input type="number" name="attempt" id="attempt">
+        <br><br>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <br><br>
+        <input type="submit" value="Submit">
+        <label for="hobbies">Hobbies:</label>
+        <input type="checkbox" name="hob1" id="hob1"> <label for=" ""> Cricket</label>
+        <input type="checkbox" name="hob2" id="hob2"> <label for=" ""> Football</label>
+        <input type="checkbox" name="hob3" id="ho31"> <label for=" ""> Chess</label>
+        <br><br>
+        <label for="address">Address:</label>
+        <textarea name="add" id="add"></textarea> <!-- gives a 2by 2 matrix to enter address as it is a lenghty string-->
+        <br><br>
+        <label for="lang">Select programming language:</label>
+        <select id="lang" name="lang" required>
+            <option value=" ">Select</option>
+            <option value="C">C</option>
+            <option value="C++">c++</option>
+            <option value="JAVA">JAVA</option>
+            <option value="PYTHON">PYTHON</option>
+        </select>
+        <br><br>
+        <label for="tel">Phone:</label>
+        <input type="tel" name="tel" id="tel" required>
+        <br><br>
+        <label for="url">URL</label>
+        <input type="url" name="url" id="url">
+        <br><br>
+        <label for="res">Resume:</label>
+        <input type="file" name="res" id="res">
+        <br><br>
+        <input type="sumbit" value="book now">
+        <input type="reset">
+
+
+
+
+</body>
+</html>

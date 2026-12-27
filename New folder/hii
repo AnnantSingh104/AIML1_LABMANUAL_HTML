@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Photos and Videos</title>
+</head>
+<body>
+
+    <h1 style="text-align: center;">My Gallery</h1>
+
+    <h2>My Photo</h2>
+    <img src="myphoto.jpg" alt="My Photo"
+         width="300" height="200">
+
+    <h2>My Family Member's Photo</h2>
+    <img src="family.jpg" alt="Family Member"
+         width="300" height="200">
+
+    <h2>My Favourite Sportsperson</h2>
+    <img src="sportsperson.jpg" alt="Sportsperson"
+         width="300" height="200">
+
+    <h2>My Videos</h2>
+
+    <h3>Video 1</h3>
+    <video width="400" height="250" controls>
+        <source src="video1.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <h3>Video 2</h3>
+    <video width="400" height="250" controls>
+        <source src="video2.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+</body>
+</html>
