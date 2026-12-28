@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce Product Page</title>
+  <style>
+    /* The first 5 PDFs teach little CSS. They show style, border, width and colors.
+       Other properties here, marked (extra) or not, come from general CSS. */
+    body {
+      background-color: #f5f7fb;
+      font-family: Arial, sans-serif;        /* (extra) */
+      margin: 10px;
+    }
+    header {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;                         /* (extra) */
+    }
+    .card {
+      width: 250px;
+      margin: 15px auto;
+      padding: 10px;                         /* (extra) */
+      border: 1px solid #ddd;
+      background-color: white;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;                         /* (extra) */
+      border: 1px solid #ddd;
+    }
+    h3 { font-size: 16px; }                  /* (extra) */
+    .description {
+      color: gray;
+      font-size: 12px;                       /* (extra) */
+    }
+    .price { color: green; }
+    del { color: gray; }
+    button {
+      width: 100%;
+      padding: 8px;                          /* (extra) */
+      background-color: #0066cc;
+      color: white;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>ShopEasy</h2>
+  </header>
+
+  <section class="card">
+    <img src="photo.jpg.jpg" alt="Green cotton T-shirt" />
+    <h3>Classic Cotton T-Shirt</h3>
+    <p class="description">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+    <p><strong class="price">&#8377;799</strong> <del>&#8377;1,199</del></p>
+    <button type="button">Add to Cart</button>
+  </section>
+</body>
+</html>
