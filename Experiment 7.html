@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navigation Menu</title>
+  <style>
+    /* display, float, clear, padding, margin and text-align are not taught
+       in the first 5 PDFs (see 01 CSS.pdf) */
+
+    .menu-one {
+      margin-top: 10px;
+    }
+
+    .menu-one a {
+      display: inline-block;     /* side by side, accepts padding and margin */
+      background-color: lightblue;
+      padding: 8px;
+      margin-right: 5px;
+    }
+
+    .menu-two {
+      margin-top: 5px;
+    }
+
+    .menu-two a {
+      float: left;               /* arranged side by side */
+      background-color: lightgreen;
+      padding: 8px;
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header style="display: block; background-color: lightgray; text-align: center; padding: 10px;">My <span style="display: inline; color: red;">Website</span> Navigation</header>
+
+  <nav class="menu-one" aria-label="Main Navigation">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <nav class="menu-two" aria-label="User Navigation">
+    <a href="#">Dashboard</a>
+    <a href="#">Profile</a>
+    <a href="#">Messages</a>
+    <a href="#">Logout</a>
+  </nav>
+
+  <p class="after-menu" style="clear: both; padding-top: 10px;">Page content starts below the floated menu.</p>
+</body>
+</html>
